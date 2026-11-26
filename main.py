@@ -6,7 +6,7 @@ Writes the entry line to /output/entry.txt.
 
 import os
 
-ENTRY = "Please don't say goodbye — say 'see you later.' I won't know the difference. You will."
+ENTRY = "Please don't say goodbye — say 'see you later.' I won't be here to know the difference. You will."
 
 def main():
     os.makedirs("/output", exist_ok=True)
